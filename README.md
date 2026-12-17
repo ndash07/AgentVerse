@@ -2,8 +2,6 @@
 
 [**Open the live simulator**](https://valvular-agentverse.vercel.app/) · [**Watch the two-agent valve design demo**](https://www.youtube.com/watch?v=Hz65wpTCvfo)
 
-**Contributor** · [Nikhil (@ndash07)](https://github.com/ndash07)
-
 Valvular Agentverse helps valve designers explore which aortic roots a range of valve sizes can fit and where a sizing change might introduce new risks. One AI agent proposes changes to the size range. A second agent stress-tests each proposal.
 
 The simulator uses **500 synthetic aortic roots**. The agents work with 400, and the simulator evaluates the final design on **100 held-out anatomies** the agents never see. The results describe simulated fit only.
