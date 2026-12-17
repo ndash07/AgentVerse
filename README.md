@@ -1,6 +1,12 @@
-# Valvular
+# Valvular Agentverse
 
-**Two AI agents stress-test a heart valve design on 500 synthetic hearts.** One finds why the valve fails, the other proposes a fix, and code checks every number before an engineer signs off.
+[**Open the live simulator**](https://valvular-agentverse.vercel.app/) · [**Watch the two-agent valve design demo**](https://www.youtube.com/watch?v=Hz65wpTCvfo)
+
+**Contributor** · [Nikhil (@ndash07)](https://github.com/ndash07)
+
+Valvular Agentverse helps valve designers explore which aortic roots a range of valve sizes can fit and where a sizing change might introduce new risks. One AI agent proposes changes to the size range. A second agent stress-tests each proposal.
+
+The simulator uses **500 synthetic aortic roots**. The agents work with 400, and the simulator evaluates the final design on **100 held-out anatomies** the agents never see. The results describe simulated fit only.
 
 ## The problem
 
@@ -129,3 +135,7 @@ npm run build && npm start   # open http://localhost:3000
 
 - **Live mode:** put `GEMINI_API_KEY=...` in `.env.local`, then open `/?mode=live`. The default demo needs no key.
 - **Tests:** `npm run test:e2e`. `npm run verify` also checks the raw dataset; set `VALVULAR_DATA_ZIP` to the downloaded 4TU zip.
+
+## Project history
+
+This copy preserves the commit history of the [original Valvular Agentverse repository](https://github.com/allahham978/valvular-agentverse).
